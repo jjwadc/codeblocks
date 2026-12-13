@@ -43,7 +43,7 @@
 		<spring.version>6.2.19</spring.version>
 		<aspectj.version>1.9.27</aspectj.version>
 		<netty.version>4.1.135.Final</netty.version>
-		<httpcomponents5.version>5.6.5</httpcomponents5.version>
+		<httpcomponents5.version>5.6.6</httpcomponents5.version>
 		<httpcomponents.version>4.5.13</httpcomponents.version>
 		<okhttp.version>5.5.1</okhttp.version>
 		<hibernate-validator.version>8.0.3.Final</hibernate-validator.version>
@@ -58,7 +58,7 @@
 		<curator.version>5.9.0</curator.version>
 		<rabbitmq-clients.version>5.33.1</rabbitmq-clients.version>
 		<jackson.version>2.21.7</jackson.version>
-		<joda-time.version>2.15.1</joda-time.version>
+		<joda-time.version>2.15.2</joda-time.version>
 		<guava.version>33.7.2-jre</guava.version>
 		<tomcat-jdbc.version>10.1.61</tomcat-jdbc.version>
 		<hikaricp.version>6.3.3</hikaricp.version>
