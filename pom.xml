@@ -43,7 +43,7 @@
 		<spring.version>6.2.19</spring.version>
 		<aspectj.version>1.9.27</aspectj.version>
 		<netty.version>4.1.135.Final</netty.version>
-		<httpcomponents5.version>5.6.6</httpcomponents5.version>
+		<httpcomponents5.version>5.7</httpcomponents5.version>
 		<httpcomponents.version>4.5.13</httpcomponents.version>
 		<okhttp.version>5.5.1</okhttp.version>
 		<hibernate-validator.version>8.0.3.Final</hibernate-validator.version>
@@ -67,7 +67,7 @@
 		<h2.version>2.3.232</h2.version>
 		<jsqlparser.version>5.3</jsqlparser.version>
 		<fst.version>2.57</fst.version>
-		<snappy.version>1.1.10.12</snappy.version>
+		<snappy.version>1.1.10.13</snappy.version>
 		<kryo.version>5.7.1</kryo.version>
 		<protostuff.version>1.8.0</protostuff.version>
 		<hessian.version>4.0.66</hessian.version>
